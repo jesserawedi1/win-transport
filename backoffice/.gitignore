@@ -1,0 +1,25 @@
+# Configuration locale (mots de passe, clés)
+/config/config.php
+.env
+.env.*
+!.env.example
+
+# Dépendances
+/vendor/
+/node_modules/
+
+# Fichiers générés
+*.log
+/storage/logs/
+/storage/framework/cache/
+/storage/framework/sessions/
+/storage/framework/views/
+
+# Fichiers uploadés (décommentez si vous ne voulez pas les versionner)
+# /public/uploads/
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
